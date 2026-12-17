@@ -12,7 +12,7 @@ body{
 
 
 p{
-    font-size:9px;
+    font-size:18px;
 }
 
 section{
@@ -20,13 +20,144 @@ section{
 }
 
 #hero{
+    min-height: 450px;
     background-image:url(../assets/images/big-size/icing-swirl-2400.webp);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+#hero .container{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-text{
+    background-color: #fff0c9;
+    border-radius: 45px;
+    padding: 45px 65px;
+    max-width: 700px;
+    width: 100%;
+}
+
+.hero-text h1{
+    color: #d76b91;
+}
+
+.hero-text p {
+    margin: auto;
+}
+#hero .brown-button{
+    margin-top: -20px;
 }
 
 .brown-button{
     background-color:#563532;
-    color: #ffff;
+    color: white;
     border:none;
     border-radius: 30px;
     padding:10px 25px;
+}
+
+.brown-button:hover {
+    background-color: #8d5260;
+}
+
+/* NAV BAR */
+header{
+    background-color: #563532 ;
+}
+
+.navbar{
+    min-height: 65px;
+}
+
+/* More About us */
+
+.welcome-layout{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.welcome-cake {
+    position:relative;
+    width:100%
+}
+
+.welcome-text{
+    flex: 1;
+}
+
+.welcome-cake button{
+    position: absolute;
+    bottom:-15px; 
+    /* is there another way to do the button like this? */
+    left: 50%;
+}
+/* FIX THIS SPOT MAYBE PUT BUTTON ON BOTTOM? */
+
+/* Celebrate section */
+.celebrate-layout{
+    display: flex;
+    align-items: center;
+    margin: auto;
+    gap: 40px;
+    max-width: 950px;
+}
+
+
+.celebrate-images{
+    display: flex;
+}
+
+.celebrate-images img{
+    width: 33.33%;
+    /* divide 100 3 ways but still distorted */
+    object-fit: cover;
+}
+
+#celebrate .brown-button{
+    position: relative;
+    top: -20px;
+}
+
+/* Gallery */
+#gallery{
+    background-color: #fff0c9
+}
+
+#gallery .carousel {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Footer */
+.footer-layout{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-card{
+    background-color: #563532;
+    color: white;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+.footer-bottom {
+    background-color: #563532;
+    padding:20px;
+    margin-top: 20px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
 }
