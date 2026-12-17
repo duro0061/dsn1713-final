@@ -1,3 +1,32 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    /* font-family: IDK WHAT FONT TO PUT HERE YET ; */
+    background-color: #f4b8cf;
+    color: #563532;
+}
+
+
+
+p{
+    font-size:9px;
+}
+
+section{
+    padding: 45px 0;
+}
+
 #hero{
     background-image:url(../assets/images/big-size/icing-swirl-2400.webp);
+}
+
+.brown-button{
+    background-color:#563532;
+    color: #ffff;
+    border:none;
+    border-radius: 30px;
+    padding:10px 25px;
 }
