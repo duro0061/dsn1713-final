@@ -101,15 +101,49 @@ header{
 }
 /* FIX THIS SPOT MAYBE PUT BUTTON ON BOTTOM? */
 
+/* Flavours */
+#flavours{
+    padding: 60px;
+}
+
+/* consider animation here!! */
+.flavour-card {
+    background: #d76b91;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0 5px 10px black;
+}
+
+.flavour-card img{
+    border-radius: 150px;
+    max-width: 220px;;
+}
+
+.flavour-card span{
+    display: block;
+    color:white;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.flavour-card p{
+    color: white;
+}
+
+.flavour-card h3{
+    color: white;
+    margin-top: 20px;
+}
+
 /* Celebrate section */
-.celebrate-layout{
+.celebrate-layout {
     display: flex;
     align-items: center;
     margin: auto;
     gap: 40px;
     max-width: 950px;
-}
-
+}   
 
 .celebrate-images{
     display: flex;
@@ -160,4 +194,27 @@ header{
     color: white;
     text-decoration: none;
     font-size: 11px;
+}
+
+/* Mobile 575px? */
+@media(max-width:575px){
+
+    ::selection{
+        padding: 25px;
+    }
+
+    .flavour-card{
+        margin: 10px 0;
+    }
+
+    #hero{
+        min-height: 250px;
+    }
+
+    .welcome-layout{
+        gap: 12px;
+    }
+    .welcome-image{
+        flex:
+    }
 }
