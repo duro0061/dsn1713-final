@@ -352,3 +352,205 @@ header{
         padding: 20px;
     }
 }
+
+
+
+                        /* THIS IS WHERE THE ORDER PAGE STARTS  */
+
+#order-hero {
+    background-color:#f4b8cf;
+    
+}
+
+/* NOT sure how to style this yet */
+#order-hero h1{
+    background-color: #563532;
+    color: white;
+    border-radius: 20px;
+    margin: auto;
+    max-width: 1000px;
+}
+
+/* Packages */
+#packages{
+    background-color: white;
+    margin-top: -30px;
+}
+
+.package-layout{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.package-card{
+    background-color: #d76b91;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    padding: 15px;
+}
+
+.package-card h2{
+    color: white;
+}
+
+.package-card img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.package-card .brown-button{
+    display: block;
+    margin: auto;
+    position: relative;
+}
+
+/* section headings */
+
+.section-heading{
+    background-color: #fff0c9;
+    margin-top: 25px;
+    padding: 30px 0;
+}
+
+.section-heading h2{
+    color: #563532;
+}
+
+/* Cupcake grid */
+#available{
+    padding: 0 0 50px;
+}
+/* need to make color exception */
+#available .section-heading{
+    padding: 30px 0;
+    background-color: #f4b8cf;
+}
+
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+.product-card{
+    background-color: #d76b91;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.product-card span{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.product-card img{
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+/* Seasonal stuff */
+#seasonal{
+    background-color: #fff0c9;
+    padding: 0 0 20px;
+}
+
+#seasonal .section-heading{
+    background-color: #fff0c9;
+}
+
+.seasonal-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    margin: auto;
+}
+.seasonal-card{
+    background-color: #b9a18c;
+}
+
+/* custom order section */
+
+#custom-order{
+    padding: 0 0 40px;
+}
+
+#custom-order .section-heading{
+    margin-bottom: 30px;
+}
+
+.custom-layout{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: auto;
+    align-items: center;
+    gap: 20px;
+}
+
+.custom-image img{
+    display: block;
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* tablet */
+@media(max-width:990px){
+
+    .product-card{
+        padding: 15px;
+    }
+
+    .product-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .seasonal-grid{
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+
+}
+/* mobile */
+@media (max-width:575px) {
+    #order-hero{
+        min-height: 100px;
+        padding: 20px;
+    }
+    
+    .package-layout{
+        grid-template-columns: 1fr;
+        max-width: 230px;
+    }
+
+    .package-card img{
+        max-width: 150px;
+    }
+
+    .product-grid{
+        grid-template-columns:1fr;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .product-card{
+        width: 100%;
+        padding: 20px;
+    }
+
+    .product-card img{
+        width: 60%;
+        max-width: 200px;
+        margin: 0 auto;
+    }
+}

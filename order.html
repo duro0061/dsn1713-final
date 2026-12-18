@@ -61,25 +61,31 @@
     </header>
 
     <main>
+        <section id="order-hero">
+            <div class="container text-center">
+                <h1>ORDER HERE</h1>
+            </div>
+        </section>
+
         <!-- Cupcakes start here -->
         <section id="packages">
             <div class="container">
                 <div class="package-layout">
 
                     <!-- package options -->
-                    <div class="pacakge-card">
+                    <div class="package-card">
                         <h2>3-PACK</h2>
                         <img src="assets/images/mobile-size/box-size-3-box-350.webp" alt="3cupcakes per pack">
                         <button class="brown-button">ADD TO CART</button>
                     </div>
 
-                    <div class="pacakge-card">
+                    <div class="package-card">
                         <h2>6-PACK</h2>
                         <img src="assets/images/mobile-size/box-size-6-box-350.webp" alt="6cupcakes per pack">
                         <button class="brown-button">ADD TO CART</button>
                     </div>
 
-                    <div class="pacakge-card">
+                    <div class="package-card">
                         <h2>12-PACK</h2>
                         <img src="assets/images/mobile-size/size-12-box-350.webp" alt="6cupcakes per pack">
                         <button class="brown-button">ADD TO CART</button>
@@ -91,7 +97,7 @@
 
         <section id="available">
             <!-- may need to add another div for background color -->
-            <div class="container">
+            <div class="container section-heading">
                 <h2>ALWAYS AVAILABLE</h2>
             </div>
 
@@ -208,7 +214,8 @@
             <div class="container">
                 <div class="seasonal-grid">
 
-                    <div class="seasonal-card">
+                    <!-- add double label so css is easier! -->
+                    <div class="product-card seasonal-card">
                         <img src="assets/images/cupake-flavours/special-christmas.webp" alt="Christmas Cupcake">
                         <h3>Candy Cane Crush</h3>
                         <p>Chocolate & Peppermint Cupcake</p>
@@ -216,7 +223,7 @@
                         <button class="brown-button">ADD TO CART</button>
                     </div>
 
-                    <div class="seasonal-card">
+                    <div class="product-card seasonal-card">
                         <img src="assets/images/cupake-flavours/special-easter.webp" alt="Easter Cupcake">
                         <h3>Some Bunny Sweet</h3>
                         <p>Carrot Cupcake</p>
@@ -224,7 +231,7 @@
                         <button class="brown-button">ADD TO CART</button>
                     </div>
 
-                    <div class="seasonal-card">
+                    <div class="product-card seasonal-card">
                         <img src="assets/images/cupake-flavours/special-spooky.webp" alt="Halloweeen Cupcake">
                         <h3>Boo Berry</h3>
                         <p>Wildberry Cupcake</p>
@@ -254,7 +261,7 @@
                     </div>
                     <form>
                         <div class="form-group">
-                            <label for="exampleInputEmail1">Email address</label>
+                            <label for="exampleInputEmail1">EMAIL</label>
                             <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email">
                             <small id="emailHelp" class="form-text text-muted"> You will recieve a response in 48 hourse or less</small>
                         </div>
