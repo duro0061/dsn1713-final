@@ -39,7 +39,7 @@ section{
     background-color: #fff0c9;
     border-radius: 45px;
     padding: 45px 65px;
-    max-width: 700px;
+    max-width: 900px;
     width: 100%;
 }
 
@@ -75,7 +75,20 @@ header{
     min-height: 65px;
 }
 
-/* More About us */
+.navbar-brand {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+.navbar-brand img{
+    display: block; 
+    height: 4rem;
+}
+
+
+/* welcome layout */
 
 .welcome-layout{
     display: flex;
@@ -84,9 +97,20 @@ header{
     gap: 40px;
 }
 
+.welcome-image{
+    flex: 1;
+    min-width: 0;
+}
+
+.welcome-cake img{
+    display: block;
+    width: 100%;
+}
+
 .welcome-cake {
     position:relative;
-    width:100%
+    width:100%;
+    height: auto;
 }
 
 .welcome-text{
@@ -142,8 +166,9 @@ header{
     align-items: center;
     margin: auto;
     gap: 40px;
-    max-width: 950px;
+    max-width: 1200px;
 }   
+
 
 .celebrate-images{
     display: flex;
@@ -170,11 +195,19 @@ header{
     overflow: hidden;
 }
 
+#gallery .carousel-item img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
 /* Footer */
 .footer-layout{
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(3,1fr)  ;
     gap: 20px;
+    margin:0 auto;
+    align-items: stretch;
 }
 
 .footer-card{
@@ -182,6 +215,13 @@ header{
     color: white;
     padding: 20px;
     border-radius: 30px;
+    box-shadow: 0 5px 10px black;
+}
+
+.footer-card p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
 .footer-bottom {
@@ -190,31 +230,125 @@ header{
     margin-top: 20px;
 }
 
+.footer-bottom-layout{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
 .footer-links a {
     color: white;
     text-decoration: none;
     font-size: 11px;
 }
 
+
 /* Mobile 575px? */
 @media(max-width:575px){
 
     ::selection{
-        padding: 25px;
+        padding: 30px 0;
     }
 
     .flavour-card{
         margin: 10px 0;
     }
 
+    /* CHECK TABLET SIZE CAUSE IT GOES WEIRD AT ONE POINT */
+
     #hero{
         min-height: 250px;
     }
 
     .welcome-layout{
-        gap: 12px;
+        flex-direction: column;
+        gap: 20px;
     }
-    .welcome-image{
-        flex:
+    
+
+    .celebrate-layout{
+        flex-direction: column;
+
+    }
+    .celebrate-images{
+        display: flex;
+        flex-direction: row;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    .footer-layout{
+        grid-template-columns: 1fr;
+        
+    }
+    
+
+}
+
+/* Tablet */
+
+@media(max-width:990px){
+
+    .navbar-brand img{
+        width: 110px;
+    }
+    
+    .hero-text{
+        max-width: 500px;
+    }
+
+    .welcome-layout{
+        gap: 20px;
+        align-items: center;
+    }
+    
+    .welcome-image img{
+        max-width: 100%;
+    }
+
+    .flavour-card {
+        padding: 10px 5px;
+    }
+
+    .flavour-card .brown-button{
+        padding: 5px 15px;
+    }
+
+    .celebrate-layout{
+        flex-direction: column;
+
+    }
+    .celebrate-images{
+        display: flex;
+        flex-direction: row;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    .footer-layout{
+        grid-template-columns: repeat(3,1fr);
+        max-width: 850px;
+    }
+
+    .footer-card{
+        min-width:0;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .footer-card p{
+        overflow-wrap:anywhere;
+    }
+
+}
+
+/* Need this because the footer text does'nt fit in some areas :( */
+@media(max-width:850px){
+    .footer-layout{
+        grid-template-columns: 1fr;
+    }
+
+    .footer-card{
+        padding: 20px;
     }
 }
