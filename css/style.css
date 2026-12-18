@@ -66,6 +66,16 @@ section{
     background-color: #8d5260;
 }
 
+button,.brown-button{
+    transition: transform 0.15s ease-in-out;
+}
+
+button:active, .brown-button:active{
+    transform: translateY(2px);
+    transform: scale(0.75);
+
+}
+
 /* NAV BAR */
 header{
     background-color: #563532 ;
@@ -208,12 +218,13 @@ header{
     gap: 20px;
     margin:0 auto;
     align-items: stretch;
+    padding-top: 20px;
 }
 
 .footer-card{
     background-color: #563532;
     color: white;
-    padding: 20px;
+    padding: 25px;
     border-radius: 30px;
     box-shadow: 0 5px 10px black;
 }
@@ -432,6 +443,10 @@ header{
     background-color: #f4b8cf;
 }
 
+#available .brown-button{
+    margin-top: 20px;
+}
+
 .product-grid{
     display: grid;
     grid-template-columns: repeat(3,1fr);
@@ -474,7 +489,16 @@ header{
     grid-template-columns: repeat(3,1fr);
     gap: 20px;
     margin: auto;
+    justify-content: center;
 }
+
+.seasonal-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+}
+
 .seasonal-card{
     background-color: #b9a18c;
 }
@@ -567,6 +591,7 @@ header{
     width: 250px;
     height: auto;
     object-fit: cover;
+    flex-shrink: 0;
 }
 
 @keyframes event-scroll{
@@ -579,16 +604,17 @@ header{
     /* OMGOSH IT WORKS but images cut for some reason? FIX THIS BEFORE SUBMIT*/
 }
 
+
 .corporate-track{
     display: flex;
     width: max-content;
-    animation: corporate-scroll 30s linear infinite;
+    animation: corporate-scroll 30s linear infinite reverse;
 }
-
 .corporate-track img{
     width: 250px;
     height: auto;
     object-fit: cover;
+    flex-shrink: 0;
 }
 
 @keyframes corporate-scroll {
@@ -596,6 +622,111 @@ header{
         transform: translateX(0);
     }
     to{
-        transform: translateX(50%);
+        transform: translateX(-50%);
+    }
+
+    /* it needs to be in reverse to agree with the same direction. idk why it needs to be negative for the animation*/
+}
+
+/* THE REST OF THE GALLERY CSS */
+
+#gallery-hero{
+    background-image: url(../assets/images/big-size/many-cupcakes-1600.webp);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    min-height: 450px;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+.hero-title{
+    background-color: #563532;
+    color: white;
+    border-radius: 20px;
+    padding: 20px;
+    width: fit-content;
+}
+
+.event-layout, .corporate-layout{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: auto;
+}
+
+#gallery-order{
+    background-color: #fff0c9;
+    text-align: center;
+}
+
+#gallery-order .brown-button{
+text-decoration: none;
+display: inline-block;
+}
+
+.event,.corporate-carousel{
+    flex: 1;
+    overflow: hidden;
+}
+
+.event-text, .corporate-text{
+    background-color: #d76b91;
+    color: white;
+    border-radius: 20px;
+    padding: 40px 50px;
+    max-width: 550px;
+}
+/* pair event and corporate together - it faster */
+.event-text p, .corporate-text p{
+    max-width: 600px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+#cupcake-gallery{
+    background-color: #fff0c9;
+    padding: 20px;
+}
+
+.gallery-container{
+    margin: auto;
+
+}
+
+.cupcake-grid{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+}
+
+.cupcake-grid img{
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+/* tablet */
+@media(max-width:990px){
+/* not much needs to change here */
+}
+
+/* mobile */
+@media (max-width: 575px){
+    .event-layout, .corporate-layout{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    #gallery-hero{
+        background-image: url(../assets/images/mobile-size/many-cupcakes-800.webp);
+        background-size: cover;
     }
 }
+    
