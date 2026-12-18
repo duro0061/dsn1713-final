@@ -554,3 +554,48 @@ header{
         margin: 0 auto;
     }
 }
+
+/* ATTEMPTING THE IMAGE CONVYOR BELT FOR GALLERY PAGE *try to name animation first*/
+
+.event-track{
+    display: flex;
+    width: max-content;
+    animation: event-scroll 30s linear infinite;
+}
+
+.event-track img{
+    width: 250px;
+    height: auto;
+    object-fit: cover;
+}
+
+@keyframes event-scroll{
+    from{
+        transform: translateX(0)
+    }
+    to{
+        transform: translateX(-50%);
+    }
+    /* OMGOSH IT WORKS but images cut for some reason? FIX THIS BEFORE SUBMIT*/
+}
+
+.corporate-track{
+    display: flex;
+    width: max-content;
+    animation: corporate-scroll 30s linear infinite;
+}
+
+.corporate-track img{
+    width: 250px;
+    height: auto;
+    object-fit: cover;
+}
+
+@keyframes corporate-scroll {
+    form{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(50%);
+    }
+}
